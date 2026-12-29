@@ -1,7 +1,7 @@
 # Hi 👋, I'm Tanvi Pushparaj
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Engineering+%7C+Data+Analytics;Intern+%40+Merck;Python+%7C+Flask+%7C+APIs+%7C+Microsoft+Fabric&center=true&width=650&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Engineering+%7C+Data+Analytics;Python+%7C+Flask+%7C+APIs+%7C+Microsoft+Fabric&center=true&width=650&height=50">
 </p>
 
 ---
